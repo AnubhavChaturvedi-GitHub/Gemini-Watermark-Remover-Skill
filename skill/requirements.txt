@@ -1,0 +1,5 @@
+numpy>=1.23
+pillow>=9.0
+scipy>=1.9
+torch>=2.0
+simple-lama-inpainting>=0.1.0
